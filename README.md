@@ -176,7 +176,3 @@ SentinelOS/
 Gunakan tools keamanan **hanya** pada sistem milik sendiri atau yang sudah memberi izin tertulis. Penyalahgunaan dapat melanggar hukum.
 
 ---
-
-<div align="center">
-<sub>Proyek Akhir Mata Kuliah Sistem Operasi</sub>
-</div>
